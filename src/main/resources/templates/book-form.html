@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h1>書籍登録</h1>
+
+<form th:action="@{/books}" th:object="${book}" method="post">
+
+タイトル：
+<input type="text" th:field="*{title}"><br>
+
+著者：
+<input type="text" th:field="*{author}"><br>
+
+出版年：
+<input type="number" th:field="*{publicationYear}"><br>
+
+ISBN：
+<input type="text" th:field="*{isbn}"><br>
+
+概要：
+<textarea th:field="*{description}"></textarea><br>
+
+<button type="submit">登録</button>
+
+</form>
+
+<a href="/books">一覧へ</a>
+
+</body>
+</html>
