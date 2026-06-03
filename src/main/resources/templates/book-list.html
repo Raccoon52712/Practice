@@ -1,31 +1,39 @@
 <!DOCTYPE html>
 <html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>書籍一覧</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
 <body>
 
-<h1>書籍一覧</h1>
+	<div class="container">
 
-<a href="/books/new">新規登録</a>
+	    <h1>📚 書籍一覧</h1>
 
-<table border="1">
-<tr>
-    <th>タイトル</th>
-    <th>著者</th>
-    <th>出版年</th>
-    <th>操作</th>
-</tr>
+	    <a href="/books/new" class="new-btn">＋ 新規登録</a>
 
-<tr th:each="book : ${books}">
-    <td th:text="${book.title}"></td>
-    <td th:text="${book.author}"></td>
-    <td th:text="${book.publicationYear}"></td>
-    <td>
-        <a th:href="@{/books/delete/{id}(id=${book.id})}">
-            削除
-        </a>
-    </td>
-</tr>
+	    <table>
+	        <tr>
+	            <th>タイトル</th>
+	            <th>著者</th>
+	            <th>出版年</th>
+	            <th>操作</th>
+	        </tr>
 
-</table>
+	        <tr th:each="book : ${books}">
+	            <td th:text="${book.title}"></td>
+	            <td th:text="${book.author}"></td>
+	            <td th:text="${book.publicationYear}"></td>
+	            <td>
+	                <a class="delete-link"
+	                   th:href="@{/books/delete/{id}(id=${book.id})}">
+	                    削除
+	                </a>
+	            </td>
+	        </tr>
+	    </table>
+
 
 </body>
 </html>

@@ -25,7 +25,7 @@ public class Book {
     @Column(name = "description")
     private String description;
 
-    // ===== Getter Setter =====
+    //Getter Setter
 
     public Long getId() {
         return id;

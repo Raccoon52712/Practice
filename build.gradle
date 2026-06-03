@@ -19,22 +19,22 @@ repositories {
 
 dependencies {
 
-	// Web
+	//Web
 	implementation 'org.springframework.boot:spring-boot-starter-web'
 
-	// Thymeleaf（HTML表示）
+	//Thymeleaf（HTML表示）
 	implementation 'org.springframework.boot:spring-boot-starter-thymeleaf'
 
 	// Security（ログイン）
 	implementation 'org.springframework.boot:spring-boot-starter-security'
 
-	// ⭐ JPA（DB操作）
+	//JPA（DB操作）
 	implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
 
-	// ⭐ MySQL接続ドライバ
+	//MySQL接続ドライバ
 	runtimeOnly 'com.mysql:mysql-connector-j'
 
-	// DevTools（自動再起動）
+	//DevTools（自動再起動）
 	developmentOnly 'org.springframework.boot:spring-boot-devtools'
 
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
