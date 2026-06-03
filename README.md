@@ -4,5 +4,5 @@ Spring Boot
 Spring Data JPA
 MySQL　8.0.45
 
-MySQLをインストールして library データベースを作成してください
+MySQLをインストールして library データベースを作成してください。
 CREATE DATABASE library;
